@@ -1,0 +1,22 @@
+Welcome to the javascript-library-sandbox wiki!
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>GitGraph.js</title>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/gitgraph.js/1.4.0/gitgraph.min.css" />
+  </head>
+  <body>
+    <h1>ど正常系</h1>
+    <canvas id="first"></canvas>
+
+    <h1>これもOK</h1>
+    <canvas id="seconds"></canvas>
+
+    <h1>これはダメ</h1>
+    <canvas id="third"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gitgraph.js/1.4.0/gitgraph.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
